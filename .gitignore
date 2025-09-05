@@ -1,0 +1,36 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Build output
+dist/
+build/
+out/
+
+# Mac/Linux swap/lock files
+*.swp
+.lock-wscript
+
+# Optional: large files
+*.zip
+*.tar.gz
